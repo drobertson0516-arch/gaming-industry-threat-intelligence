@@ -29,10 +29,11 @@ This project examines campaign activity, malicious indicators, adversary behavio
 
 Detection ratios represent historical observations and should not be interpreted as definitive measurements of threat severity.
 
+
 ## Project Deliverables
 
 - [Threat Intelligence Report](Marsalek-Threat-Intelligence-Report.pdf)
-- [IOC Tracker](Marsalek%20IOC%20Tracker.xlsx)
+- [IOC Tracker](marsalek-ioc-tracker.csv)
 - [MITRE ATT&CK Mapping](mitre-attack-mapping.md)
 - [Supporting Evidence](evidence/)
 - [Intelligence Sources and References](references.md)
